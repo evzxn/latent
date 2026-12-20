@@ -1,0 +1,16 @@
+@font-face{font-family:AnnotationRoman;src:url(fonts/annotation/roman.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:AnnotationItalic;src:url(fonts/annotation/italic.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:AnnotationModernist;src:url(fonts/annotation/modernist.ttf);font-weight:400;font-display:swap}
+/* The lab alters annotations only; headings, essay text and interaction layouts are unchanged. */
+[data-type=roman]{--mono:AnnotationRoman,Georgia,serif;--annotation-size:16px;--annotation-tracking:.055em;--annotation-case:uppercase}
+[data-type=modernist]{--mono:AnnotationModernist,Arial,sans-serif;--annotation-size:14px;--annotation-tracking:.135em;--annotation-case:uppercase}
+[data-type=catalogue]{--mono:AnnotationItalic,Georgia,serif;--annotation-size:17px;--annotation-tracking:.015em;--annotation-case:lowercase}
+[data-type] :is(.book-name,.cover-text>span,.cover-plate figcaption,.vertical-title,.chapter,.book-byline,.illustrations figcaption,.map-caption>span,.axis-x,.axis-y,.atlas-legend,.live-label,.live-bottom,.text-button,.error-note,.specimen-index span,.endpoint-card label,.dim,.dim-caption,.variation-card>span,.variation-pair span,.pipeline span,.probe-row span:last-child,.book-end>span){
+ font-family:var(--mono);font-size:var(--annotation-size);letter-spacing:var(--annotation-tracking);text-transform:var(--annotation-case);font-weight:400;
+}
+[data-type] .note{font-family:var(--mono);font-size:var(--annotation-size);letter-spacing:0;line-height:1.45}
+[data-type] :is(.dim,.dim-caption,.error-note,.probe-row span:last-child){font-variant-numeric:tabular-nums;text-transform:none;letter-spacing:0}
+[data-type] :is(.text-button,.endpoint-card label){font-size:14px;letter-spacing:.02em}
+[data-type] .book-name{white-space:normal}
+[data-type] .book-byline{line-height:1.4}
+.sample .cover-plate{display:block;min-height:0;height:auto;max-height:none;align-self:auto}.sample .cover-plate:before{display:none}.sample .cover-plate img{transform:none;position:relative;width:100%;height:auto}.sample .cover-plate .vertical-title{position:absolute;top:14px;right:8px;bottom:auto;font-family:var(--mono);font-size:var(--annotation-size);writing-mode:vertical-rl}
